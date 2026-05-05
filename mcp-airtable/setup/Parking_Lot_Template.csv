@@ -1,0 +1,2 @@
+Claude_ID,Item,Context,Status,Category,Added_Date,Resolution,Resolved_Date,Related_Decision,Project,Last_Modified_Source,Last_Modified_At,Updated_By_MCP
+PL-001,Example parking-lot item,Context for the open question,Open,Technology,2026-01-01,,,,,Claude,2026-01-01T00:00:00.000Z,true

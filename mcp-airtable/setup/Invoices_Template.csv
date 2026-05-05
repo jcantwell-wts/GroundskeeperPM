@@ -1,0 +1,2 @@
+Claude_ID,Invoice ID,Invoiced date,Service Period Start,Service Period End,Amount,Due Date,Payment Date,Payment Link,Status,Notes,Project,Last_Modified_Source,Last_Modified_At,Updated_By_MCP
+INV-001,2026-001,2026-01-01,2026-01-01,2026-01-31,0,2026-01-15,,,Sent,Example invoice,,Claude,2026-01-01T00:00:00.000Z,true

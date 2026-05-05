@@ -1,0 +1,2 @@
+Claude_ID,Date Identified,Description,Requestor,Classification,Disposition,Status,Hours Estimate,Cost Estimate,Hours Actual,Cost Actual,Value Exchange (Client),Value Exchange (Consultant),Strategic Alignment,Notes,Client Acknowledgment,Acknowledgment Date,Acknowledgment Notes,Related Decisions,Related Actions,Related Parking Lot,Project,Last_Modified_Source,Last_Modified_At,Updated_By_MCP
+SC-001,2026-01-01,Example scope-change description,Requestor name,Out of Scope,Under Discussion,Active,0,0,0,0,,,,,Pending,,,,,,,Claude,2026-01-01T00:00:00.000Z,true

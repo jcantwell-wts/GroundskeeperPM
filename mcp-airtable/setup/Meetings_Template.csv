@@ -1,0 +1,2 @@
+Claude_ID,Meeting_Date,Meeting_Type,Status,Attendees,Duration_Minutes,Notes,Transcript_Source,Transcript_ID,Project,Last_Modified_Source,Last_Modified_At,Updated_By_MCP
+MTG-001,2026-01-01,Weekly Standup,Completed,Alice; Bob,30,Example meeting notes,Fireflies,,,Claude,2026-01-01T00:00:00.000Z,true

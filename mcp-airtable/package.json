@@ -1,0 +1,22 @@
+{
+  "name": "gk-airtable-mcp",
+  "version": "0.1.0",
+  "description": "MCP server giving Claude Code direct CRUD access to an Airtable base structured for the Groundskeeper project management system.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "airtable": "^0.12.2",
+    "dotenv": "^16.3.1",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  }
+}

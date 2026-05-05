@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Editor
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Node (in case anyone adds tooling)
+node_modules/
+
+# Local notes (don't commit work-in-progress on the docs themselves)
+SCRATCH.md
+NOTES.md
